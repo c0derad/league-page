@@ -4092,5 +4092,501 @@ export const weeklyRecaps = {
       `
     }
   }
+},
+  12: {
+  intro: `
+    Week 12 is officially in the books.
+
+    And JV has apparently decided that normal fantasy football scores are beneath him.
+
+    PeterPanthers scored:
+
+    203.20.
+
+    Two hundred and three fucking points.
+
+    High Man.
+
+    First 200-burger of the season.
+
+    Jahmyr Gibbs scored 48.2.
+
+    D'Andre Swift scored 29.2.
+
+    Blake Corum scored 28.5.
+
+    JV's three running backs combined for 105.9 points before the rest of the roster
+    even got involved.
+
+    The funniest part?
+
+    Trevor scored 141.82.
+
+    Show Me Your TDs put up what would normally be a very strong week and still lost
+    by 61.38.
+
+    Biggest ass beating of Week 12.
+
+    Somehow it gets worse.
+
+    Trevor also left 87.2 points on the bench.
+
+    Eighty-seven point two.
+
+    The highest bench total of the week by a completely irresponsible margin.
+
+    The theoretical Trevor experience was therefore approximately 229 points of fantasy
+    football scattered between the starting lineup and the bench.
+
+    He lost by sixty-one.
+
+    Elsewhere, Chaney resurfaced with 137.24 and beat Josh by 43.6.
+
+    Moore Oil Coming scored 93.64, which may constitute the first documented evidence
+    that Josh's offense is technically capable of mortality.
+
+    Ryan beat The Car Bombs 133.32 to 98.92 and continues doing Ryan things.
+
+    Charles beat Vigo by 44.10 behind a 42-point Rhamondre Stevenson performance that
+    reads like somebody accidentally enabled arcade mode.
+
+    T2 beat Jansen.
+
+    Again, actual sentence:
+
+    T2 beat Jansen.
+
+    Rhodes and Pags also finally won another game, beating Campus Legends 116.14 to
+    101.16.
+
+    JVentureSexOffender now has two wins.
+
+    Both managers are reportedly still employed.
+
+    Madison beers Box scored 89.42 and takes Low Man.
+
+    The Czar's Week 12 record is officially 0-0 because no formal picks were published.
+
+    No retroactive selections.
+
+    No creative accounting.
+
+    The official season record therefore remains 28-20.
+
+    Week 12 belonged to JV.
+
+    Everybody else was simply present.
+
+    Judgment has been rendered.
+  `,
+
+  matchups: {
+    1: {
+      headline: "JV JUST SCORED 203 FUCKING POINTS",
+      recap: `
+        There is no clever way to ease into this.
+
+        PeterPanthers scored 203.20.
+
+        Two hundred.
+
+        Three.
+
+        Point two.
+
+        JV went completely fucking ballistic.
+
+        Jahmyr Gibbs carried 21 times for 205 yards and three touchdowns, caught all five
+        of his targets for another 47 yards and finished with 48.2 fantasy points.
+
+        Forty-eight point two.
+
+        From one player.
+
+        D'Andre Swift apparently watched that and decided JV's other running backs needed
+        representation.
+
+        Swift added 29.2 on 162 total yards and a touchdown.
+
+        Then Blake Corum carried the ball 32 times for 184 yards and a score and added
+        another 21 receiving yards.
+
+        28.5.
+
+        Gibbs.
+
+        Swift.
+
+        Corum.
+
+        Combined fantasy points:
+
+        105.9.
+
+        From three running backs.
+
+        Trevor never had a chance.
+
+        Which is insane, because Trevor scored 141.82.
+
+        Show Me Your TDs got 44 points from Chuba Hubbard after he ran for 198 yards and
+        three touchdowns.
+
+        James Cook added 19.5.
+
+        Ollie Gordon scored 18.3.
+
+        That is normally a lineup you feel pretty good about.
+
+        JV beat it by 61.38.
+
+        Biggest ass beating of the week.
+
+        And somehow Trevor's humiliation contains another layer.
+
+        Show Me Your TDs left 87.2 points on the bench.
+
+        Eighty-seven point two.
+
+        Most in the league.
+
+        By a lot.
+
+        So Trevor's roster generated approximately 229.02 total points between the lineup
+        and the bench and still managed to experience one of the largest losses of the season.
+
+        That is almost art.
+
+        PeterPanthers takes High Man at 203.20.
+
+        JV reminds everyone why this roster has spent most of the season near the top
+        of these rankings.
+
+        Trevor scored 141.
+
+        Nobody will remember.
+
+        Two hundred and three.
+
+        Jesus Christ.
+      `
+    },
+
+    2: {
+      headline: "Chaney Just Beat Josh by 44 Points Because Nothing Makes Sense",
+      recap: `
+        Moore Oil Coming finally looked human.
+
+        Unfortunately for Josh, it happened on the exact week Chaney decided to remember
+        he owns a fantasy team.
+
+        The Oilers beat Moore Oil Coming 137.24 to 93.64.
+
+        Final margin:
+
+        43.60.
+
+        Rome Odunze led Chaney with 26.7 after catching two touchdowns.
+
+        Chris Rodriguez Jr. somehow turned 38 rushing yards into three touchdowns and
+        21.8 fantasy points.
+
+        CeeDee Lamb added 20.4.
+
+        The Oilers did not require one absurd 40-point performance.
+
+        The lineup simply produced enough useful scores across the board.
+
+        Josh experienced the opposite.
+
+        JSN was excellent again with 26.8.
+
+        Carnell Tate added 22.1.
+
+        Cam Little scored 15.
+
+        Everyone else essentially filed for PTO.
+
+        Moore Oil Coming finished at 93.64.
+
+        This is the same team that had previously scored:
+
+        157.80.
+
+        153.92.
+
+        157.46.
+
+        124.56.
+
+        159.64.
+
+        Then suddenly:
+
+        93.64.
+
+        Fantasy football remains a dignified and predictable exercise.
+
+        Chaney improves his standing with one of his better performances of the year.
+
+        Josh gets reminded that even the league's most explosive offense occasionally
+        produces a crime scene.
+
+        The important distinction:
+
+        One bad week does not erase what Josh has been.
+
+        One good week also does not erase what Chaney has been.
+
+        But for one Sunday, The Oilers absolutely kicked his ass.
+      `
+    },
+
+    3: {
+      headline: "Ryan Handles the Post-Maye Car Bombs Without Much Drama",
+      recap: `
+        The first full post-Drake Maye experience has arrived.
+
+        It was not particularly enjoyable.
+
+        Naberhood Sex Offender beat The Car Bombs 133.32 to 98.92.
+
+        Final margin:
+
+        34.40.
+
+        Ryan once again did not need anything particularly exotic.
+
+        Jonathan Taylor scored 32.9 on 179 total yards and two touchdowns.
+
+        Jonah Coleman added 15.2.
+
+        Ashton Jeanty scored 13.8.
+
+        Then the rest of Naberhood supplied enough competent production to push the total
+        comfortably past 130.
+
+        That is what Ryan has done all season.
+
+        No unnecessary drama.
+
+        Just points.
+
+        The Car Bombs got an excellent performance from Javonte Williams.
+
+        101 rushing yards.
+
+        Two rushing touchdowns.
+
+        Three catches.
+
+        Another receiving touchdown.
+
+        33.3 fantasy points.
+
+        Drake London added 16.8.
+
+        Tyler Shough gave The Czar 14.22 in his first major appearance as the replacement
+        for the injured Drake Maye.
+
+        And then the lineup largely stopped producing.
+
+        Final score:
+
+        98.92.
+
+        This was the concern when Maye went down.
+
+        The skill-position talent remains real.
+
+        Chase, London, Javonte, Skattebo and Golden can still create strong weeks.
+
+        But the margin for error has become considerably smaller.
+
+        Against Ryan, considerably smaller was not enough.
+
+        The Car Bombs take the loss.
+
+        Naberhood continues operating like a team that expects to beat everybody.
+      `
+    },
+
+    4: {
+      headline: "RHODES AND PAGS WON ANOTHER FOOTBALL GAME",
+      recap: `
+        Emergency bulletin.
+
+        JVentureSexOffender has won a fantasy football matchup.
+
+        Again.
+
+        Rhodes and Pags beat Campus Legends 116.14 to 101.16.
+
+        The 14.98-point margin was somehow the closest game of Week 12.
+
+        Bijan Robinson finally provided the type of performance this roster has desperately
+        needed, scoring 26.3 on 183 total yards and a touchdown.
+
+        C.J. Stroud added 24.54.
+
+        Washington's defense scored 20.
+
+        That was enough.
+
+        Campus, meanwhile, returned directly to its previous programming.
+
+        One week after JQ scored 177.62, Campus Legends scored 101.16.
+
+        Christian McCaffrey led the lineup with 19.1.
+
+        Minnesota's defense also scored 19.
+
+        George Pickens added 11.7.
+
+        And that was essentially the offense.
+
+        The especially painful number is 53.1.
+
+        That is how many points Campus left on the bench.
+
+        So after producing one of the best scores of the season, JQ followed it with
+        101 points, 53 on the bench and a loss to the league's one-win team.
+
+        Consistency remains an aspirational concept.
+
+        Rhodes and Pags now have two wins.
+
+        This does not reopen the roster-quality defense.
+
+        The court already ruled on that matter.
+
+        But the inmates have apparently discovered a tunnel.
+      `
+    },
+
+    5: {
+      headline: "Rhamondre Stevenson Personally Evicted Vigo From the Building",
+      recap: `
+        Charles beat Madison beers Box 133.52 to 89.42.
+
+        Final margin:
+
+        44.10.
+
+        Rhamondre Stevenson was completely absurd.
+
+        109 rushing yards.
+
+        Three rushing touchdowns.
+
+        Four catches.
+
+        31 receiving yards.
+
+        Another touchdown.
+
+        Four total touchdowns.
+
+        42 fantasy points.
+
+        That is nearly half of Vigo's entire team total from one running back.
+
+        Amon-Ra St. Brown added 21.6.
+
+        T.J. Hockenson scored 18.3.
+
+        For once, Charles had the talent and the actual lineup result pointing in the
+        same direction.
+
+        Vigo did not.
+
+        Trevor Lawrence led Madison beers Box with 16.42.
+
+        Justin Jefferson added 15.4.
+
+        Jameson Williams scored 14.
+
+        Nobody reached 17.
+
+        Final total:
+
+        89.42.
+
+        Low Man.
+
+        The trades have made Vigo's roster more interesting.
+
+        The scoreboard remains unconvinced.
+
+        Charles has spent most of the season looking like a roster that should have a
+        better record.
+
+        This was the version that supports that argument.
+
+        Madison beers Box has spent most of the season looking exactly like the record.
+
+        This was also that version.
+      `
+    },
+
+    6: {
+      headline: "T2 Has Apparently Decided Jansen Is His Personal Project",
+      recap: `
+        Big frydown beat Nigasaki 110.64 to 91.50.
+
+        There are several interesting things about that sentence.
+
+        The first is that Jansen scored 91.5.
+
+        The second is that T2 has now strung together enough competent football that
+        we may actually have to stop treating every good performance as paranormal activity.
+
+        Bucky Irving led the way with 29.7 after rushing for 144 yards and two touchdowns.
+
+        Dak Prescott added 26.54.
+
+        Emmett Johnson followed up his Week 10 breakout with another 19.6.
+
+        That trio supplied 75.84 points.
+
+        Nigasaki got 25.3 from Caleb Williams.
+
+        Zay Flowers added 22.
+
+        Carolina's defense scored 13.
+
+        After that, not much happened.
+
+        Final total:
+
+        91.50.
+
+        Jansen's season remains one of the strangest arcs in the league.
+
+        Start 0-3.
+
+        Win five straight.
+
+        Hand Ryan his first loss.
+
+        Suddenly look like a legitimate contender.
+
+        Then everything starts sliding backward.
+
+        Nigasaki has now produced multiple subpar performances after that surge and the
+        offense looks considerably less frightening than it did a month ago.
+
+        T2, meanwhile, has recently scored 152.68 and now wins again with 110.64.
+
+        Is Big frydown good?
+
+        We are not prepared to issue that statement.
+
+        Has Big frydown stopped being automatically funny?
+
+        Unfortunately, evidence is accumulating.
+      `
+    }
+  }
 }
 };
